@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>견적 문의 | 결온정밀</title>
+  <meta name="description" content="도면을 첨부해 결온정밀에 가공 견적을 문의하세요. 공장 위치와 찾아오는 길도 안내합니다. (포트폴리오용 샘플 사이트)">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header is-top">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="결온정밀 홈">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17Z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="6.5" fill="none" stroke="#1458d4" stroke-width="2.4"/><path d="M20 9.5v5M20 25.5v5" stroke="currentColor" stroke-width="2.4"/></svg>
+        <span><strong>결온정밀</strong><small>GYEOLON PRECISION</small></span>
+      </a>
+      <nav class="gnb" id="gnb" aria-label="주요 메뉴"><a href="about.html">회사소개</a><a href="business.html">사업분야·제품</a><a href="quality.html">설비·품질</a><a href="contact.html" aria-current="page">견적 문의</a></nav>
+      <div class="header-cta">
+        <a class="tel" href="#">(전화번호)</a>
+        <a class="btn primary" href="contact.html#quote">견적 문의</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-controls="gnb" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <img src="https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=2000&q=75" alt="도면 위에 놓인 가공 부품">
+      <div class="wrap">
+        <p class="label">Contact</p>
+        <h1>견적 문의</h1>
+        <p>도면을 받은 날부터 영업일 하루 안에 답을 드립니다.</p>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="견적 문의 세부 메뉴">
+      <div class="wrap">
+        <ul>
+          <li><a href="#quote">견적 문의</a></li>
+          <li><a href="#location">오시는 길</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="section" id="quote">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="label">Request a Quote</p>
+          <h2 class="title">도면 한 장으로<br>시작하세요</h2>
+          <p class="lead">수량, 소재, 납기가 정해지지 않았어도 괜찮습니다. 아는 만큼만 적어 주시면 담당자가 연락드려 함께 정리합니다.</p>
+          <dl class="info-list">
+            <div><dt>전화</dt><dd class="big">(전화번호)</dd></div>
+            <div><dt>팩스</dt><dd>(팩스번호)</dd></div>
+            <div><dt>이메일</dt><dd>(이메일)</dd></div>
+            <div><dt>상담 시간</dt><dd>평일 08:30 – 17:30 (점심 12:00 – 13:00)</dd></div>
+          </dl>
+          <div class="prep">
+            <h3>이런 자료가 있으면 견적이 빨라집니다</h3>
+            <ul class="checks">
+              <li>3D 모델(STEP) 또는 2D 도면(DWG, PDF)</li>
+              <li>필요 수량과 희망 납기</li>
+              <li>소재, 표면처리, 열처리 조건</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="form reveal">
+          <h2>견적 문의서</h2>
+          <p><b class="req">*</b> 표시는 꼭 적어 주세요.</p>
+          <div class="fields-form">
+            <div class="field"><label for="f-company">회사명 <b>*</b></label><input id="f-company" name="company" required autocomplete="organization"></div>
+            <div class="field"><label for="f-name">담당자 <b>*</b></label><input id="f-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="f-tel">연락처 <b>*</b></label><input id="f-tel" name="tel" type="tel" required autocomplete="tel" placeholder="(전화번호)"></div>
+            <div class="field"><label for="f-mail">이메일</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="(이메일)"></div>
+            <div class="field"><label for="f-field">문의 분야</label>
+              <select id="f-field" name="field"><option value="">선택해 주세요</option><option>반도체 장비 부품</option><option>자동차 부품</option><option>의료기기 부품</option><option>자동화 설비 부품</option><option>기타</option></select></div>
+            <div class="field"><label for="f-material">소재</label>
+              <select id="f-material" name="material"><option value="">선택해 주세요</option><option>알루미늄</option><option>스테인리스</option><option>탄소강·합금강</option><option>티타늄</option><option>엔지니어링 플라스틱</option><option>미정·상담 필요</option></select></div>
+            <div class="field"><label for="f-qty">수량</label><input id="f-qty" name="qty" type="number" min="1" inputmode="numeric" placeholder="예: 10"></div>
+            <div class="field"><label for="f-date">희망 납기</label><input id="f-date" name="date" type="date"></div>
+            <div class="field full"><span class="label-text">도면 첨부</span>
+              <div class="file-box"><input id="f-file" name="file" type="file" multiple accept=".step,.stp,.dwg,.dxf,.pdf,.jpg,.png"><label for="f-file">파일 선택</label><span class="file-name">선택한 파일 없음</span></div>
+              <p class="hint">STEP, DWG, DXF, PDF, 이미지 파일 (샘플 사이트라 실제로 올라가지 않습니다)</p></div>
+            <div class="field full"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="message" placeholder="공차, 표면처리, 검사 성적서 필요 여부 등을 적어 주세요."></textarea></div>
+          </div>
+          <label class="agree"><input type="checkbox" name="agree" required> <span>견적 상담을 위해 회사명, 담당자, 연락처, 이메일을 수집하고 상담이 끝나면 1년 뒤 파기하는 데 동의합니다. <b class="req">*</b></span></label>
+          <button class="btn primary" type="submit">견적 문의 보내기 <span class="arrow">→</span></button>
+          <p class="form-done" role="status" hidden>샘플 사이트라서 문의 내용은 실제로 전송되지 않았습니다. 실제 사이트에서는 담당자 이메일이나 관리 페이지로 전달됩니다.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section bg-gray" id="location">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="label">Location</p>
+          <h2 class="title">오시는 길</h2>
+          <p class="lead">경기도 가상시 샘플산업로 45 · 샘플일반산업단지 B동</p>
+        </div>
+        <div class="map-box reveal" role="img" aria-label="결온정밀 공장 위치 약도">
+          <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#fff" stroke-linecap="round">
+              <path d="M-20 300H1220" stroke-width="36"/>
+              <path d="M520 -20V440" stroke-width="20"/>
+              <path d="M-20 120H1220" stroke-width="12"/>
+              <path d="M840 -20V440M200 -20V440" stroke-width="10"/>
+            </g>
+            <g fill="#cfd6de"><rect x="560" y="150" width="240" height="110"/><rect x="240" y="150" width="240" height="110"/><rect x="560" y="330" width="240" height="80"/><rect x="880" y="150" width="200" height="110"/><rect x="240" y="330" width="240" height="80"/></g>
+            <path d="M1060 300h120" stroke="#1458d4" stroke-width="6" stroke-linecap="round"/>
+            <text x="1120" y="345" text-anchor="middle" font-size="15" fill="#5c6672">샘플 IC 방면</text>
+          </svg>
+          <div class="pin"><b>결온정밀 B동</b><i></i></div>
+          <span class="map-note">약도입니다. 실제 사이트에서는 지도 서비스를 연결합니다.</span>
+        </div>
+        <ul class="ways">
+          <li class="reveal"><h3>자가용</h3><p>샘플 IC에서 산업단지 방면 4km, 약 7분<br>내비게이션에 '결온정밀' 입력</p></li>
+          <li class="reveal"><h3>대중교통</h3><p>샘플역에서 산업단지 순환버스 00번<br>'산단 B동' 정류장 하차</p></li>
+          <li class="reveal"><h3>화물 입고</h3><p>정문 옆 화물 출입구 이용<br>평일 08:30 – 17:00 입고 가능</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="logo" href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17Z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="20" cy="20" r="6.5" fill="none" stroke="#1458d4" stroke-width="2.4"/><path d="M20 9.5v5M20 25.5v5" stroke="currentColor" stroke-width="2.4"/></svg>
+          <span><strong>결온정밀</strong><small>GYEOLON PRECISION</small></span>
+        </a>
+        <nav aria-label="하단 메뉴">
+          <a href="about.html">회사소개</a>
+          <a href="business.html">사업분야·제품</a>
+          <a href="quality.html">설비·품질</a>
+          <a href="contact.html">견적 문의</a>
+        </nav>
+      </div>
+      <p class="footer-info">
+        <span>결온정밀(주)</span>
+        <span>대표 김가상</span>
+        <span>경기도 가상시 샘플산업로 45</span>
+        <span>T. (전화번호)</span>
+        <span>F. (팩스번호)</span>
+        <span>사업자등록번호 000-00-00000</span>
+      </p>
+      <p class="legal">포트폴리오용 샘플 사이트입니다. 회사명, 대표자, 주소, 연락처, 실적과 인증 정보는 모두 가상이며 실제 기업과 관련이 없습니다. Photos: Unsplash</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="맨 위로">TOP</button>
+  <nav class="mbar" aria-label="빠른 메뉴">
+    <a href="#">전화 문의</a>
+    <a href="contact.html#quote">견적 문의</a>
+  </nav>
+  <script src="js/main.js"></script>
+</body>
+</html>
